@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #f8fafc;
+  background: #050505;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #050505;
+  color: #f8fafc;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::selection {
+  background: rgba(232, 33, 39, 0.28);
+  color: #ffffff;
+}
+
+select option {
+  background: #090d13;
+}
+
+pre {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid #050505;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #111827;
+  }
+
+  header,
+  footer,
+  #command-center,
+  #program-roadmap,
+  #launch-readiness,
+  #dependencies,
+  #validation-triage,
+  #risk-engine,
+  #scenario-simulator,
+  #launch-plan,
+  #methodology {
+    display: none !important;
+  }
+
+  #weekly-epm-update {
+    padding-top: 0 !important;
+  }
+
+  [data-print-surface],
+  [data-print-surface] * {
+    color: #111827 !important;
+  }
+}
